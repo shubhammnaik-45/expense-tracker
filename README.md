@@ -1,4 +1,4 @@
-# Expense Tracker 2.1 — Netflix-style dashboard
+# Expense Tracker  dashboard
 
 A single-file Python desktop app: **Tkinter GUI + SQLite storage**, no pip installs needed
 (charts are drawn on `tk.Canvas`, so no matplotlib).
